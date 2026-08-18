@@ -13,13 +13,6 @@ Passionate programmer, I am always looking for new challenges.
 </p>
 
 ---
- 
-## 📚 GitHub Analytics
- 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=OrtiCodeWorks&show_icons=true&theme=tokyonight)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=OrtiCodeWorks&layout=compact&theme=tokyonight)
- 
----
 
 ## 🌐 You can find me on :
 <p align="start">
